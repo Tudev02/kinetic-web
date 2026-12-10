@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KINETIC Studio — Entrena en 45 Minutos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="estilos/style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">
+        <img src="img/gemini-svg.svg" alt="KINETIC Studio" height="40" />
+      </a>
+      <nav class="nav-links">
+        <a href="#disciplinas">Disciplinas</a>
+        <a href="#horarios">Horarios</a>
+        <a href="#horarios" class="btn-primary btn-sm">Reservar</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <span class="tag">ENTRENAMIENTO BOUTIQUE · CERO CONTRATOS</span>
+      <h1>ENTRENA EN 45 MINUTOS</h1>
+      <p>Sesiones de alta intensidad con iluminación inmersiva y reserva directa en segundos.</p>
+      <a href="#horarios" class="btn-primary">VER HORARIOS</a>
+    </div>
+  </section>
+
+  <section id="disciplinas" class="section">
+    <div class="container">
+      <h2>DISCIPLINAS</h2>
+      <div class="disciplines-grid">
+        <article class="disc-card">
+          <span class="disc-icon">⚡</span>
+          <h3>HIIT</h3>
+          <p>Intervalos metabólicos de máxima quema calórica en 45 min.</p>
+        </article>
+        <article class="disc-card">
+          <span class="disc-icon">🥊</span>
+          <h3>BOX</h3>
+          <p>Técnica de golpeo en saco pesado + acondicionamiento core.</p>
+        </article>
+        <article class="disc-card">
+          <span class="disc-icon">🏋️</span>
+          <h3>FUERZA</h3>
+          <p>Levantamiento funcional progresivo para potencia y resistencia.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="horarios" class="section">
+    <div class="container">
+      <div class="schedule-header">
+        <h2>HORARIOS DE HOY</h2>
+        <div class="filters" role="group" aria-label="Filtrar disciplinas">
+          <button class="filter-btn active" data-type="all">Todas</button>
+          <button class="filter-btn" data-type="HIIT">HIIT</button>
+          <button class="filter-btn" data-type="Box">Box</button>
+          <button class="filter-btn" data-type="Fuerza">Fuerza</button>
+        </div>
+      </div>
+
+      <div id="schedule-list" class="schedule-list"></div>
+    </div>
+  </section>
+
+  <div id="booking-modal" class="modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true">
+      <button id="close-modal" class="close-btn" aria-label="Cerrar">✕</button>
+      <h3 id="modal-class-title">Reservar clase</h3>
+      <p id="modal-class-meta" class="meta"></p>
+
+      <form id="booking-form">
+        <input type="text" id="client-name" placeholder="Tu nombre completo" required />
+        <input type="email" id="client-email" placeholder="Tu correo electrónico" required />
+        <button type="submit" class="btn-primary">Confirmar cupo</button>
+      </form>
+      <div id="booking-result" class="result" hidden></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">© 2026 KINETIC Studio</div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

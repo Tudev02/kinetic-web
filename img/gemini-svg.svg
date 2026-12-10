@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 100" width="380" height="100">
+  
+  <g id="Capa_Fondo">
+    <rect width="380" height="100" rx="16" fill="#0D0D0F" />
+  </g>
+
+  
+  <g id="Capa_Isotipo">
+    <rect x="16" y="14" width="72" height="72" rx="16" fill="none" stroke="#CCFF00" stroke-width="5" />
+    <polygon points="38,28 48,28 44,72 34,72" fill="#CCFF00" />
+    <polygon points="46,50 66,28 76,28 54,51" fill="#CCFF00" />
+    <polygon points="47,49 56,49 71,72 60,72" fill="#CCFF00" />
+  </g>
+
+  
+  <g id="Capa_Texto_KINETIC" fill="#F5F5F7">
+    
+    <path d="M108 32 H116 V68 H108 Z M115 51 L130 32 H139 L122 52 Z M117 48 L124 48 L139 68 H130 Z" />
+    
+    <path d="M148 32 H156 V68 H148 Z" />
+    
+    <path d="M168 32 H175 V68 H168 Z M191 32 H198 V68 H191 Z M168 32 H175 L198 68 H191 Z" />
+    
+    <path d="M210 32 H218 V68 H210 Z M210 32 H236 V39 H210 Z M210 47 H232 V53 H210 Z M210 61 H236 V68 H210 Z" />
+    
+    <path d="M246 32 H276 V39 H246 Z M257 32 H265 V68 H257 Z" />
+    
+    <path d="M286 32 H294 V68 H286 Z" />
+    
+    <path d="M306 32 H336 V39 H306 Z M306 32 H314 V68 H306 Z M306 61 H336 V68 H306 Z" />
+  </g>
+
+  
+  <g id="Capa_Acento">
+    <polygon points="346,68 354,32 361,32 353,68" fill="#CCFF00" />
+  </g>
+</svg>
